@@ -93,7 +93,7 @@ export default class AssetDashboard extends React.Component<IAssetDashboardProps
                       className={styles.btnPrimary}
                       
                     >
-                      Utilice el buscador para mas productos.
+                      Utilice el buscador para más productos.
                     </button>
                   </div>
                 )}
