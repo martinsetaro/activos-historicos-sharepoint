@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "useGulp": false,
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "20.9.0",
+    "sdksVersions": {},
+    "version": "1.22.2",
+    "libraryName": "portal-gestion-activos",
+    "libraryId": "15471d08-0d17-48f2-82ed-e0e6dd804814",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "portal-gestion-activos",
+    "solutionShortDescription": "portal-gestion-activos description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "portal-gestion-activos-client-side-solution",
+    "id": "15471d08-0d17-48f2-82ed-e0e6dd804814",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.22.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "portal-gestion-activos description"
+      },
+      "longDescription": {
+        "default": "portal-gestion-activos description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "portal-gestion-activos Feature",
+        "description": "The feature that activates elements of the portal-gestion-activos solution.",
+        "id": "fdb26fa0-f999-46f5-8bb8-0285b90ef563",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/portal-gestion-activos.sppkg"
+  }
+}

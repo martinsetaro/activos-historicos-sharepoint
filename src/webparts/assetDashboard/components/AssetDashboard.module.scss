@@ -1,0 +1,159 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+// 1. Variables
+$primary-blue: #0078d4;
+$hover-blue: #004578;
+$background-grey: #f8f9fa;
+$white: #ffffff;
+$text-main: #323130;
+$text-secondary: #605e5c;
+$status-available: #107c10;
+
+.assetDashboard {
+  width: 100%;
+
+  .container {
+    padding: 20px; // Reducimos un poco el padding general para móviles
+    background-color: $background-grey;
+    min-height: 400px;
+    width: 100%;
+    box-sizing: border-box;
+
+    @media (min-width: 768px) {
+      padding: 32px;
+    }
+  }
+
+  // 2. Encabezado y Buscador
+  .header {
+    display: flex;
+    flex-direction: column; // Por defecto en columna para móvil
+    gap: 15px;
+    margin-bottom: 25px;
+    border-bottom: 2px solid $primary-blue;
+    padding-bottom: 15px;
+
+    @media (min-width: 600px) {
+      flex-direction: row; // En PC se pone uno al lado del otro
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .title {
+      font-size: 22px;
+      font-weight: 600;
+      color: $primary-blue;
+      margin: 0;
+    }
+  }
+
+  .inputSearch {
+    padding: 10px 15px;
+    border: 1px solid #8a8886;
+    border-radius: 4px;
+    width: 100%; // Ancho completo en móvil
+    max-width: 300px;
+    outline: none;
+
+    &:focus {
+      border-color: $primary-blue;
+    }
+  }
+
+  // 3. Contenedor de Resultados
+  .resultsContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 12px; // Espacio entre filas
+    width: 100%;
+  }
+
+  // 4. Tarjeta Compacta (Estilo Fila)
+  .assetItem {
+    background: $white;
+    padding: 15px 20px;
+    border-radius: 2px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    border-left: 5px solid $primary-blue;
+    display: flex;
+    flex-direction: column; // En móvil sigue siendo columna pero más apretada
+    width: 100%;
+    box-sizing: border-box;
+    transition: all 0.2s ease;
+
+    // Cuando la pantalla es grandecita (Tablet/PC), se vuelve una sola fila
+    @media (min-width: 768px) {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    &:hover {
+      background-color: #fcfcfc;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+    }
+
+    .assetTitle {
+      font-size: 16px;
+      font-weight: 600;
+      color: $primary-blue;
+      margin-bottom: 5px;
+      flex: 2; // Le damos más peso al título en la fila
+
+      @media (min-width: 768px) {
+        margin-bottom: 0;
+      }
+    }
+
+    .assetDetail {
+      font-size: 13px;
+      color: $text-secondary;
+      margin: 2px 0;
+      flex: 1;
+
+      @media (min-width: 768px) {
+        margin: 0 10px;
+        text-align: right; // Alinea los datos a la derecha en PC
+      }
+      
+      strong {
+        color: $text-main;
+      }
+    }
+
+    // Clase para ocultar la ubicación en móviles y que no sature
+    .hideOnMobile {
+      @media (max-width: 600px) {
+        display: none;
+      }
+    }
+
+    .statusGreen {
+      color: $status-available;
+      font-weight: bold;
+    }
+  }
+
+  // 5. Botones y Estados Vacíos
+  .emptyState {
+    text-align: center;
+    padding: 40px 20px;
+    
+    span { font-size: 40px; display: block; }
+    p { color: $text-secondary; margin-bottom: 20px; }
+  }
+
+  .btnPrimary {
+    background-color: $primary-blue;
+    color: $white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 2px;
+    cursor: pointer;
+    font-weight: 600;
+
+    &:hover {
+      background-color: $hover-blue;
+    }
+  }
+}
